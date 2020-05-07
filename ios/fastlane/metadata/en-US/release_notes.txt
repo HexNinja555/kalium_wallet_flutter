@@ -1,4 +1,6 @@
-- Mnemonic phrase support
-- Arabic and Latvian added
-- RTL layout support
-- Miscellaneous bug fixes
+- Quick QR scan shortcut by swiping up send button
+- General reliability approvements when publishing blocks
+- Fixed paper wallet loading bugs
+- Support face authentication on Pixel 4
+- Security improvements
+- Numerous performance improvements, especially on lower end devices
