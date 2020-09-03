@@ -1,6 +1,3 @@
-- Quick QR scan shortcut by swiping up send button
-- General reliability approvements when publishing blocks
-- Fixed paper wallet loading bugs
-- Support face authentication on Pixel 4
-- Security improvements
-- Numerous performance improvements, especially on lower end devices
+- Introduce the new monKey, more information at https://monkey.banano.cc
+- Allow up to 50 accounts
+- General bug fixes and improvements
