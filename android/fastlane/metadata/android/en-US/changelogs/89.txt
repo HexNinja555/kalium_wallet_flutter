@@ -1,0 +1,3 @@
+- Add unconfirmed indicator for unconfirmed transactions
+- Add Danish translation
+- Updates & bug fixes
