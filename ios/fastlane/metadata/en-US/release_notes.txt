@@ -1,3 +1,5 @@
-- Add unconfirmed indicator for unconfirmed transactions
-- Add Danish translation
-- Updates & bug fixes
+- Misc. fixes and improvements
+- Add Catalan translation
+- Add Ukrainian translation
+- Add Ukrainian hryvnia currency
+- Update other translations

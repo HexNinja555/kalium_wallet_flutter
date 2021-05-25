@@ -1,0 +1,5 @@
+- Misc. fixes and improvements
+- Add Catalan translation
+- Add Ukrainian translation
+- Add Ukrainian hryvnia currency
+- Update other translations
