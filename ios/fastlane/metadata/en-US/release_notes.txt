@@ -1,4 +1,4 @@
-- Misc. fixes and improvements
-- Add support for Catalan, Norwegian, and Ukrainian languages
-- Add Ukrainian hryvnia currency
-- Update other translations
+- Add Uranium theme
+- Add option to change block explorer to bananolooker
+- Improve QR Scannability
+- General bug fixes & improvements
