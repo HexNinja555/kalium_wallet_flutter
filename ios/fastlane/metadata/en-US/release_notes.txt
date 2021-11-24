@@ -1,2 +1,3 @@
-- Add representative option using yellow spy glass
-- Add Bengali language
+- Add representative chooser powered by yellow spy glass
+- Add Bengali translation
+- Misc. fixes and improvements
